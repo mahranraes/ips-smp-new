@@ -1,0 +1,8 @@
+{
+  "appId": "com.mhrnki.ipsguru",
+  "appName": "Asisten Guru IPS SMP",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
